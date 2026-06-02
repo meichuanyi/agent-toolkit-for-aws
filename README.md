@@ -140,3 +140,58 @@ In 2025, AWS began releasing MCP servers, skills, and plugins as part of [AWS La
 ## License
 
 This project is licensed under the Apache-2.0 License. See [LICENSE](LICENSE) for details.
+
+## FAQ
+
+### What is AWS Agent Toolkit?
+
+AWS Agent Toolkit provides official, AWS-supported MCP servers, skills, and plugins to integrate AWS services into AI agent workflows. It enables AI agents to interact with AWS resources securely and efficiently.
+
+### Key Features
+
+| Feature | Description |
+|---------|-------------|
+| **AWS Integration** | Connect AI agents to AWS services seamlessly |
+| **MCP Servers** | Model Context Protocol servers for AI compatibility |
+| **Skills Library** | Pre-built skills for common AWS operations |
+| **Security Best Practices** | AWS-recommended security configurations |
+| **Multi-Agent Support** | Works with various AI agent frameworks |
+
+### How to get started?
+
+1. Check the [Installation Guide](#installation) in the README
+2. Configure your AWS credentials
+3. Choose the MCP servers or skills you need
+4. Integrate with your AI agent framework
+5. Start using AWS services through your AI agents
+
+### What AWS services are supported?
+
+- **Compute** - EC2, Lambda, ECS, EKS
+- **Storage** - S3, EBS, EFS
+- **Database** - RDS, DynamoDB, Aurora
+- **AI Services** - Bedrock, SageMaker, Rekognition
+- **Security** - IAM, KMS, Secrets Manager
+- **Monitoring** - CloudWatch, X-Ray
+
+### Is this toolkit free?
+
+The toolkit itself is open-source and free. AWS service usage follows standard AWS pricing. Check the [AWS Pricing](https://aws.amazon.com/pricing/) for service costs.
+
+### How can I contribute?
+
+1. Fork the repository
+2. Create a feature branch
+3. Make your changes with clear commit messages
+4. Submit a pull request following AWS contribution guidelines
+
+### Where can I get help?
+
+- **AWS Documentation** - Official AWS guides and tutorials
+- **GitHub Issues** - Report bugs or request features
+- **AWS Support** - For AWS service-specific questions
+- **Community Forums** - AWS Developer Forums
+
+---
+
+**Maintained by AWS with ❤️**
