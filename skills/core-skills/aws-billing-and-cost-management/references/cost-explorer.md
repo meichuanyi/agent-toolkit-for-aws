@@ -21,7 +21,7 @@
 
 **API cost:** Each `GetCostAndUsage` or `GetCostForecast` call costs $0.01. Cache results.
 
-**Hourly granularity:** Requires opt-in in Cost Explorer preferences. Only available for past 14 days. Hourly + resource-level only works for EC2 Compute.
+**Hourly granularity:** Requires opting in through Cost Explorer preferences. Only available for past 14 days. Hourly + resource-level only works for EC2 Compute.
 
 **Tags take 24 hours** to appear after activation, and only for resources that incurred costs after activation — not retroactive.
 
